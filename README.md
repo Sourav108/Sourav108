@@ -9,7 +9,6 @@ I have 4 years of experience building and running production systems at Oracle a
 - **Oracle Cloud Infrastructure, Compute:** APIs for the lifecycle and status of bare metal and VM instances, and the serial console connection service. I reworked the region build order into a dependency graph so new regions come up faster, fixed recurring region build failures in Terraform, and did the proof of concept and rollout for a Redis to Valkey migration on encrypted clusters.
 - **Oracle Health:** workflow orchestration and payer integrations for an intelligent prior authorization platform, with Kafka-based processing and LLM-assisted questionnaire filling.
 - **Amazon, Product Safety and Compliance:** work allocation and orchestration services on AWS and DynamoDB.
-- **HCL Technologies:** C++ and PL/SQL for manufacturing execution systems.
 
 M.Tech in Computer Science, IIT Kharagpur.
 
