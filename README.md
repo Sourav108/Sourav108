@@ -19,6 +19,7 @@ Java · Spring Boot · Go · REST · Microservices · Kafka · Redis · PostgreS
 - **[Text-to-Learn](https://github.com/Sourav108/text-to-learn):** an asynchronous course generation pipeline. Spring Boot API, Go workers, Kafka with a transactional outbox, PostgreSQL and Redis, with idempotent event handling, retries and dead-lettering, provider failover behind circuit breakers, and live progress over server-sent events.
 - **[Serial System](https://github.com/Sourav108/serial-system):** a horizontally scalable serial number service in Java with a C++ client. Stateless instances allocate contiguous ranges through row-level locking in a shared database, checked by a concurrent test across two instances.
 - **[Redis patterns](https://github.com/Sourav108/redis-distributed-systems):** Spring Boot modules for distributed locks, a sliding-window rate limiter in Lua, cache stampede protection and atomic inventory reservation, with tests.
+- **Nifty Weekly Pulse:** a weekly market snapshot of the Nifty 50, built as a Python data pipeline. A scheduled GitHub Action fetches daily prices incrementally, computes RSI, distance from the 200-day moving average, biggest movers and sector moves, and renders a static site with a chart page per stock that Vercel deploys after each run. An offline test suite checks the indicator maths and confirms a clean rebuild matches byte for byte.
 - **[URL Shortener](https://github.com/Sourav108/url-shortener):** a Spring Boot and MySQL service for short-code generation and redirects, with problem+json errors.
 
 ### Writing
