@@ -6,6 +6,8 @@ Backend engineer building APIs, distributed services and cloud infrastructure in
 
 I have 4 years of experience building and running production systems at Oracle and Amazon. I am most interested in backend infrastructure, distributed systems, and platforms in healthtech and fintech.
 
+Now I am going deep on LLMs. I am building **SahityaGPT**, a small GPT written and trained from scratch on public-domain poetry in English, Hindi and Bengali, and an [LLM Tools learning path](https://sourav-saha.in/tools/llm-tools) on my site: 22 steps with tools that run in the browser, starting with a working tokenizer.
+
 ### Experience
 
 - **Oracle Cloud Infrastructure, Compute:** APIs for the lifecycle and status of bare metal and VM instances, and the serial console connection service. I reworked the region build order into a dependency graph so new regions come up faster, fixed recurring region build failures in Terraform, and did the proof of concept and rollout for a Redis to Valkey migration on encrypted clusters.
